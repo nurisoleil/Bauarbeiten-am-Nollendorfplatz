@@ -1,9 +1,13 @@
 SubwaySim 2 – Bauarbeiten am Nollendorfplatz (Ansagen-Mod für U1 & U3)
 =
-*Autor: nurisoleil
-*Fahrzeuge: HK (IBIS) · A3E / A3L92 / GI (FB7)
-*1. Inhalt dieses Pakets
-------------------------------------------------------------------------
+
+Fahrzeuge: HK (IBIS) · A3E / A3L92 / GI (FB7)
+-
+
+Autor: nurisoleil
+
+1 Inhalt dieses Pakets
+-
 Ordner "Mods":
 - U1_U_Wt_Bauarbeiten_Np  (Lua-Skripte für U1 Pendelverkehr)
 - U3_K_Sno_Bauarbeiten_Np (Lua-Skripte für U3 Pendelverkehr)
@@ -13,7 +17,7 @@ Ordner "Paks":
 - U3_K_Sno_Bauarbeiten_Np_P.pak (Audio-Dateien U3)
 
 
-*2. Installation
+2 Installation
 ------------------------------------------------------------------------
 1. Kopiere die beiden Ordner aus "Mods" in den offiziellen Mod-Ordner.
    (Falls der Ordner "Mods" noch nicht existiert, bitte neu anlegen.)
@@ -21,11 +25,11 @@ Ordner "Paks":
    deiner Spielinstallation.
 
 
-*3. Aktivierung im Spiel
+3 Aktivierung im Spiel
 ------------------------------------------------------------------------
 1. Starte den Sandboxmodus auf der U1 oder U3 in Berlin (HK, A3E, A3L92 oder GI).
    WICHTIG: Achte darauf, dass dein Zug bereits auf dem richtigen
-   Abfahrtsgleis bzw. in der richtigen Fahrtrichtung steht (siehe 5.)!
+   Abfahrtsgleis bzw. in der richtigen Fahrtrichtung steht (siehe 5)!
    - auch eine Fahrplanfahrt möglich: U3 Kurs 9, 20:25 Uhr
 3. Drücke im Führerstand die Taste zum Wechseln der Ansagen-Sets
    (Standard: Shift + Y), bis oben die jeweilige Baustelle angezeigt wird:
@@ -33,20 +37,22 @@ Ordner "Paks":
    - "Baustelle Np - U3 K > Sno"
 
 
-*4. Bedienung & Routencodes (nur in Richtung Baustelle!)
+4 Bedienung & Routencodes (nur in Richtung Baustelle!)
 ------------------------------------------------------------------------
---- Baureihe HK (IBIS) ---
+*Baureihe HK (IBIS)*
+
 Linie, Start und Ziel direkt im IBIS auswählen:
 - U1 (Uhlandstraße -> Wittenbergplatz):  Linie U1 | Start: Uhlandstraße | Ziel: Wittenbergplatz
 - U3 (Krumme Lanke -> Spichernstraße):   Linie U3 | Start: Krumme Lanke | Ziel: Spichernstraße
 
---- Baureihen A3E / A3L92 / GI (FB7) ---
-Code eintippen und mit ET bestätigen (richtiges Gleis beachten, siehe 5.):
+*Baureihen A3E / A3L92 / GI (FB7)*
+
+Code eintippen und mit ET bestätigen (richtiges Gleis beachten, siehe 5):
 - U1 (Uhlandstraße -> Wittenbergplatz):  1761 + ET
 - U3 (Krumme Lanke -> Spichernstraße):   3330 + ET  (bzw. Originalcode 3330, falls eingetragen)
 
 
-*5. Wichtig für Rückfahrten & normale Fahrten
+5 Wichtig für Rückfahrten & normale Fahrten
 ------------------------------------------------------------------------
 Die Baustellen-Sets sind ausschließlich für die Hinfahrt in den
 Pendelverkehr (Uhlandstraße -> Wittenbergplatz bzw. Krumme Lanke ->
