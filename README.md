@@ -1,7 +1,7 @@
 SubwaySim 2 – Bauarbeiten am Nollendorfplatz (Ansagen-Mod für U1 & U3)
-Autor: nurisoleil
-Fahrzeuge: HK (IBIS) · A3E / A3L92 / GI (FB7)
 =
+*Autor: nurisoleil
+*Fahrzeuge: HK (IBIS) · A3E / A3L92 / GI (FB7)
 *1. Inhalt dieses Pakets
 ------------------------------------------------------------------------
 Ordner "Mods":
