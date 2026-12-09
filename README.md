@@ -34,12 +34,8 @@ Ansagen-Paket für den Pendelverkehr auf der Berliner **U1** und **U3** bei Baua
 
 ## 🛠️ 2. Installation
 
-1. **Mods-Ordner:** Kopiere die beiden Ordner aus `Mods` in den offiziellen Mod-Ordner von *SubwaySim 2*:
-   * **Windows:** `C:\Users\<DeinName>\Dokumente\My Games\SubwaySim 2\Mods\`
-   * **macOS:** `~/Documents/My Games/SubwaySim 2/Mods/`  
-   *(Falls der Ordner `Mods` noch nicht existiert, bitte einfach neu anlegen.)*
-2. **Paks-Ordner:** Kopiere die beiden `.pak`-Dateien aus `Paks` in den `Paks`-Ordner deiner Spielinstallation:
-   * `...\SubwaySim 2\SubwaySim2\Content\Paks\`
+1. **Mods-Ordner:** Kopiere die beiden Ordner aus `Mods` in den offiziellen Mod-Ordner von SubwaySim 2.
+2. **Paks-Ordner:** Kopiere die beiden `.pak`-Dateien aus `Paks` in den `Paks`-Ordner deiner Spielinstallation.
 
 ---
 
