@@ -27,8 +27,8 @@ Ansagen-Paket für den Pendelverkehr auf der Berliner **U1** und **U3** bei Baua
 * `U3_K_Sno_Bauarbeiten_Np` *(Lua-Skripte für U3 Pendelverkehr)*
 
 **Ordner `Paks`:**
-* `U1_U_Wt_Bauarbeiten_Np_P.pak` *(Audio-Dateien U1)*
-* `U3_K_Sno_Bauarbeiten_Np_P.pak` *(Audio-Dateien U3)*
+* `U1_U_Wt_Bauarbeiten_Np_v1.pak` *(Audio-Dateien U1)*
+* `U3_K_Sno_Bauarbeiten_Np_v1.pak` *(Audio-Dateien U3)*
 
 ---
 
