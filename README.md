@@ -46,7 +46,7 @@ Ansagen-Paket für den Pendelverkehr auf der Berliner **U1** und **U3** bei Baua
    * **Fahrplanmodus:** Ebenfalls nutzbar – sinnvoll ist hier vor allem **U3 Kurs 9 um 20:25 Uhr** (`Krumme Lanke → Spichernstraße`).
    * **Wichtig:** Achte darauf, dass dein Zug bereits auf dem richtigen Abfahrtsgleis bzw. in der richtigen Fahrtrichtung steht (siehe Abschnitt 5)!
 2. **Ansagen-Set umschalten:**
-   * Drücke im Führerstand die Taste zum Wechseln der Ansagen-Sets (Standard: **`Shift + Y`**), bis oben die jeweilige Baustelle angezeigt wird:
+   * Drücke im Führerstand die Taste zum Wechseln der Ansagen-Sets (Standard: **`Shift + Y`**), bis unten die jeweilige Baustelle angezeigt wird:
      * `"Baustelle Np - U1 U > Wt"`
      * `"Baustelle Np - U3 K > Sno"`
 
